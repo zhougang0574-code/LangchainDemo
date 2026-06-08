@@ -1,12 +1,14 @@
 import os
 import json
 import httpx
-from typing import TypedDict
+from typing_extensions import TypedDict
 
 from langchain.agents import create_agent
 from langchain_core.tools import tool
 from langchain_openai import ChatOpenAI
+import dotenv
 
+dotenv.load_dotenv()
 
 # 1.Tool 定义
 @tool
